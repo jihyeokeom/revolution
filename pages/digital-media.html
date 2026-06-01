@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Media Project — Graduate Archive</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <style>
+    .page-hero {
+      background: linear-gradient(145deg, #0a0a0a 0%, #1a1a1a 40%, #0d1117 100%);
+    }
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 65%, rgba(0,199,140,0.4) 0%, transparent 55%),
+                  radial-gradient(circle at 80% 25%, rgba(88,188,255,0.3) 0%, transparent 45%);
+    }
+    .page-hero__label { color: #58bcff; }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">
+        <svg width="20" height="20" viewBox="0 0 814 1000" fill="currentColor">
+          <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.5 135.4-317.3 269-317.3 70.1 0 128.4 46.3 172.5 46.3 42.8 0 109.6-49 192.5-49 31.1 0 108.2 2.6 168.4 71.4zm-136.7-244c31.4-37.4 54.5-89.6 54.5-141.8 0-7.1-.6-14.3-1.9-20.1-52 1.9-113.8 34.7-150.3 77.1-28.9 32.8-56.8 85-56.8 137.9 0 7.7 1.3 15.5 1.9 18 3.2.6 8.4 1.3 13.6 1.3 46.8 0 103.1-31.4 138.9-72.4z"/>
+        </svg>
+      </a>
+      <ul class="nav__links">
+        <li><a href="identity-design.html">Identity Design</a></li>
+        <li><a href="digital-media.html" style="color:#fff">Digital Media</a></li>
+        <li><a href="product-transportation.html">Product & Transportation</a></li>
+        <li><a href="product-system.html">Product System</a></li>
+      </ul>
+      <button class="nav__search" aria-label="검색">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="8.5" cy="8.5" r="6.5"/>
+          <line x1="13.5" y1="13.5" x2="19" y2="19"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <span class="page-hero__label">전공 02</span>
+    <h1 class="page-hero__title">Digital Media<br>Project</h1>
+    <p class="page-hero__subtitle">인터랙티브 미디어, UX/UI 디자인, 모션 그래픽 & 디지털 경험 탐구</p>
+  </section>
+
+  <main class="page-content">
+    <div class="page-content__coming">
+      <h2>작품 준비 중</h2>
+      <p>Digital Media Project 전공의 졸업작품이 곧 공개됩니다.</p>
+      <a href="../index.html" class="btn-back">← 메인으로 돌아가기</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__bottom">
+        <p>Copyright © 2025 Graduate Archive. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>
